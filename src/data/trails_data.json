@@ -1,0 +1,249 @@
+[
+  {
+    "id": "nps_ebla",
+    "name": "Ebey's Landing National Historical Reserve",
+    "location": "WA, USA",
+    "summary": "This stunning landscape on the Salish Sea, with its rich farmland and promising seaport, lured the earliest American pioneers north of the Columbia River to Ebey\u2019s Landing. Today Ebey\u2019s Landing National Historical Reserve preserves the historical, agricultural and cultural traditions of both Native and Euro-American \u2013 while offering spectacular opportunities for recreation.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Astronomy",
+      "Stargazing",
+      "Biking",
+      "Mountain Biking",
+      "Road Biking"
+    ],
+    "park_url": "https://www.nps.gov/ebla/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/3C84BC00-1DD8-B71B-0BD2CA9CA44675E9.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "Fall and Winter often bring blustery and rainy weather, and while winter storm watching might be fun from the many beaches within the Reserve, it's important to watch for high waves and logs coming ashore. Always dress appropriately for the weather, which can change suddenly from warm to chilly very quickly.",
+      "last_updated": "2026-03-08T14:49:08.372307"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372327",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_fova",
+    "name": "Fort Vancouver National Historic Site",
+    "location": "OR,WA, USA",
+    "summary": "Located on the north bank of the Columbia River, in sight of snowy mountain peaks and a vibrant urban landscape, this park has a rich cultural past. From a frontier fur trading post, to a powerful military legacy, the magic of flight, and the origin of the American Pacific Northwest, history is shared at four unique sites. Discover stories of transition, settlement, conflict, and community.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Arts and Culture",
+      "Craft Demonstrations",
+      "Cultural Demonstrations",
+      "Biking",
+      "Guided Tours"
+    ],
+    "park_url": "https://www.nps.gov/fova/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/3C7E8577-1DD8-B71B-0B5ABB3F175DDD81.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "Fort Vancouver National Historic Site is located in a mild, temperate climate. However, in the case of severe weather, park alerts posted on the park's website will provide information about emergency closures.",
+      "last_updated": "2026-03-08T14:49:08.372381"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372387",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_iafl",
+    "name": "Ice Age Floods National Geologic Trail",
+    "location": "WA,OR,ID,MT, USA",
+    "summary": "At the end of the last Ice Age, 18,000 to 15,000 years ago, an ice dam in northern Idaho created Glacial Lake Missoula stretching 3,000 square miles around Missoula, Montana. The dam burst and released flood waters across Washington, down the Columbia River into Oregon before reaching the Pacific Ocean. The Ice Age Floods forever changed the lives and landscape of the Pacific Northwest.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Guided Tours",
+      "Self-Guided Tours - Walking",
+      "Self-Guided Tours - Auto",
+      "Junior Ranger Program"
+    ],
+    "park_url": "https://www.nps.gov/iafl/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/A003C5CE-E0EB-2AC6-FC8EDC134B1DFD19.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "The National Geologic Trail is a collection of sites stretched across a four state area, the weather will vary from site to site. Please check the weather for your local region, or the region you'll be visiting, through their respective sites.",
+      "last_updated": "2026-03-08T14:49:08.372406"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372410",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_klse",
+    "name": "Klondike Gold Rush - Seattle Unit National Historical Park",
+    "location": "WA, USA",
+    "summary": "Seattle flourished during and after the Klondike Gold Rush. Merchants supplied people from around the world passing through this port city on their way to a remarkable adventure in the Yukon Territory of Canada. Today, the park is your gateway to learn about the Klondike Gold Rush, explore the area's public lands, and engage with the local community.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Guided Tours",
+      "Self-Guided Tours - Walking",
+      "Living History",
+      "Park Film",
+      "Museum Exhibits"
+    ],
+    "park_url": "https://www.nps.gov/klse/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/39704550-FCDA-D336-B4FBEE35BD2793C2.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "Warm dry summers from mid-July through mid-Sept, all the rest of the year, mainly rainy and cool.",
+      "last_updated": "2026-03-08T14:49:08.372424"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372428",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_laro",
+    "name": "Lake Roosevelt National Recreation Area",
+    "location": "WA, USA",
+    "summary": "The ancient geologic landscape of the upper Columbia River cradles Lake Roosevelt in walls of stone carved by massive ice age floods. Come explore the shorelines and learn the stories of American Indians, traders and trappers, settlers and dam builders who called this place home. Swim, boat, hike, camp, and fish at this hidden gem in Northeast Washington, created by the Grand Coulee Dam.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Auto and ATV",
+      "Scenic Driving",
+      "Astronomy",
+      "Stargazing",
+      "Boating"
+    ],
+    "park_url": "https://www.nps.gov/laro/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/3C878C15-1DD8-B71B-0B3F6762ED559E9B.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "Lake Roosevelt is generally a cool or cold place from fall through spring with overcast skies. In the summer, the skies clear and present warm to hot days. More information on weather can be found under Alerts and Conditions.",
+      "last_updated": "2026-03-08T14:49:08.372440"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372443",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_lecl",
+    "name": "Lewis & Clark National Historic Trail",
+    "location": "IA,ID,IL,IN,KS,KY,MO,MT,NE,ND,OH,OR,PA,SD,WA,WV, USA",
+    "summary": "The Lewis and Clark National Historic Trail winds nearly 4,900 miles through the homelands of more than 60 Tribal nations. It follows the historic outbound and inbound routes of the Lewis and Clark Expedition of 1803-1806 from Pittsburgh, Pennsylvania to the Pacific Ocean. Follow the trail to find the people, places, and stories that make up the complex legacy of the expedition.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Auto and ATV",
+      "Scenic Driving",
+      "Biking",
+      "Boating",
+      "Fishing"
+    ],
+    "park_url": "https://www.nps.gov/lecl/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/FA29AF56-DF2B-8692-40F8422E38FB9093.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "In winter, watch for ice on trails and sidewalks. In summer, make sure to drink plenty of water and wear sunscreen on hot days. Keep in mind the Trail covers 16 states, use www.weather.gov to look up the specific area you plan to visit.",
+      "last_updated": "2026-03-08T14:49:08.372455"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372459",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_lewi",
+    "name": "Lewis and Clark National Historical Park",
+    "location": "OR,WA, USA",
+    "summary": "Explore the timeless rainforests and majestic coastal vistas. Discover the rich heritage of the native people. Unfold the dramatic stories of America's most famous explorers. The park encompasses sites along the Columbia River and the Pacific Coast. Follow in the footsteps of the explorers and have an adventure in history.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Fishing",
+      "Food",
+      "Picnicking",
+      "Guided Tours",
+      "Self-Guided Tours - Walking"
+    ],
+    "park_url": "https://www.nps.gov/lewi/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/54612AA3-0734-3D97-137865DFB9918D11.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "We see an average of 70 inches of rain a year and we are the foggiest location in the Lower 48 states. Summer months are usually nice with days ranging from 55-70 degrees. Winters are wet and mild, usually 40-55 degrees. During the 106 days the Lewis and Clark Expedition wintered at Fort Clatsop in 1806 it rained all but 12 days and they saw the sun 6 times. While we are usually not so dreary make sure to prepare for rain or shine.",
+      "last_updated": "2026-03-08T14:49:08.372470"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372473",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_mapr",
+    "name": "Manhattan Project National Historical Park",
+    "location": "NM,WA,TN, USA",
+    "summary": "The Manhattan Project is one of the most transformative events of the 20th century. It ushered in the nuclear age with the development of the world\u2019s first atomic bombs. Most of this development took place in three secret communities located in Hanford, WA, Los Alamos, NM and Oak Ridge, TN. Today, you can visit these three sites that make up Manhattan Project National Historical Park.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Guided Tours",
+      "Junior Ranger Program",
+      "Park Film",
+      "Museum Exhibits"
+    ],
+    "park_url": "https://www.nps.gov/mapr/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/E310F561-EC32-2AE8-9AE265815F917C5C.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "The Manhattan Project National Historical Park has units in Hanford, WA, Los Alamos, NM, and Oak Ridge, TN. Check local weather conditions at each unit before you visit.",
+      "last_updated": "2026-03-08T14:49:08.372485"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372489",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_miin",
+    "name": "Minidoka National Historic Site",
+    "location": "ID,WA, USA",
+    "summary": "During World War II, over 120,000 people of Japanese ancestry were forcibly removed from their homes and incarcerated without due process of law. Although little remains of the barbed-wire fences and tar-papered barracks, the Minidoka concentration camp once held over 13,000 Japanese Americans in the Idaho desert. Minidoka preserves their legacy and teaches the importance of civil liberties.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Guided Tours",
+      "Self-Guided Tours - Walking",
+      "Junior Ranger Program",
+      "Museum Exhibits"
+    ],
+    "park_url": "https://www.nps.gov/miin/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/3C874621-1DD8-B71B-0B29C1E739E9977F.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "Jerome and Twin Falls, Idaho, gets 10 inches of rain per year. On average, there are 213 sunny days per year here. The July high is around 94 degrees. The January low is 22. High winds are common, and little shade is available at the site.",
+      "last_updated": "2026-03-08T14:49:08.372500"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372503",
+    "data_source": "nps"
+  },
+  {
+    "id": "nps_mora",
+    "name": "Mount Rainier National Park",
+    "location": "WA, USA",
+    "summary": "Ascending to 14,410 feet above sea level, Mount Rainier stands as an icon in the Washington landscape. An active volcano, Mount Rainier is the most glaciated peak in the contiguous U.S.A., spawning five major rivers. Subalpine wildflower meadows ring the icy volcano while ancient forest cloaks Mount Rainier\u2019s lower slopes. Wildlife abounds in the park\u2019s ecosystems. A lifetime of discovery awaits.",
+    "difficulty": "varies",
+    "rating": 4.5,
+    "activities": [
+      "Auto and ATV",
+      "Scenic Driving",
+      "Astronomy",
+      "Stargazing",
+      "Biking"
+    ],
+    "park_url": "https://www.nps.gov/mora/index.htm",
+    "img_url": "https://www.nps.gov/common/uploads/structured_data/49F34094-B893-7DD6-5AE0F0220724B0EF.jpg",
+    "conditions": {
+      "weather": "Unknown",
+      "temperature": null,
+      "alerts": "Weather patterns at Mount Rainier are strongly influenced by the Pacific Ocean and elevation. The climate is generally cool and rainy, with summer highs in the 60s and 70s. While July and August are the sunniest months of the year, rain is very likely in spring, fall, and winter. Visitors should be aware that mountain weather is very changeable. In the higher elevations, like Paradise, winter can last from November to May with many feet of snow on the ground.",
+      "last_updated": "2026-03-08T14:49:08.372515"
+    },
+    "indexed_at": "2026-03-08T14:49:08.372518",
+    "data_source": "nps"
+  }
+]
